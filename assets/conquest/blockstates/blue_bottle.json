@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "": [{ "model": "conquest:block/blue_bottle" },
+	{ "model": "conquest:block/blue_bottle", "y": 90 },
+	{ "model": "conquest:block/blue_bottle", "y": 180 },
+	{ "model": "conquest:block/blue_bottle", "y": 270 }
+	]
+  }
+}

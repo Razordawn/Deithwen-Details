@@ -1,0 +1,9 @@
+{
+	"credit": "Made with Blockbench",
+	"parent": "conquest:block/travertine_plinth_cornice_inner",
+	"textures": {
+		"end": "conquest:block/2_advanced_refined/1_stone/5_sandstone/dark_column_topbottom",
+		"particle": "conquest:block/2_advanced_refined/1_stone/5_sandstone/dark_plinth_cornice",
+		"side": "conquest:block/2_advanced_refined/1_stone/5_sandstone/dark_plinth_cornice"
+	}
+}

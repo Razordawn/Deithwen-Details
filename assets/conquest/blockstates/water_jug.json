@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "": [{ "model": "conquest:block/water_jug" },
+	{ "model": "conquest:block/water_jug", "y": 90 },
+	{ "model": "conquest:block/water_jug", "y": 180 },
+	{ "model": "conquest:block/water_jug", "y": 270 }
+	]
+  }
+}

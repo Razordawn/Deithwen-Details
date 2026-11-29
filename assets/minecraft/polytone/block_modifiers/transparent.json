@@ -1,0 +1,8 @@
+{
+  "targets": [
+    "minecraft:dark_oak_sign"
+
+  ],
+ "render_type": "cutout"
+  }
+}

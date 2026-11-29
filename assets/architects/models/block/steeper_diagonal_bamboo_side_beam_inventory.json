@@ -1,0 +1,7 @@
+{
+  "parent": "architects:block/steeper_diagonal_side_beam_inventory",
+  "textures": {
+    "end": "conquest:block/1_basic_refined/3_wood/larch_wood_beam_top",
+    "side": "conquest:block/1_basic_refined/3_wood/larch_wood_beam"
+  }
+}
