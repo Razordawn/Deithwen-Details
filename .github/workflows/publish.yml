@@ -2,7 +2,7 @@ name: Create new release
 on:
   workflow_dispatch:
 jobs:
-  compile-mrpack:
+  compile-zip:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout code
