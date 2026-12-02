@@ -1,0 +1,6 @@
+# Made in Blockbench 5.2.0-beta.1
+newmtl m_b5042481-4ffb-0a9e-c91d-705a20e16c01
+map_Kd #side.png
+newmtl m_db8167ef-2e31-e682-22d0-6900d608294e
+map_Kd #end.png
+newmtl none

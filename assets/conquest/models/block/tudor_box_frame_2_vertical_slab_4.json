@@ -1,0 +1,8 @@
+{
+  "parent": "conquest:block/templates/parent_vertical_slab_4",
+  "textures": {
+    "bottom": "conquest:block/1_basic_refined/3_wood/spruce/spruce_paneling",
+    "side": "conquest:block/2_advanced_refined/4_tudor/tudor_box_frame_ext",
+    "top": "conquest:block/1_basic_refined/3_wood/spruce/spruce_paneling"
+  }
+}
